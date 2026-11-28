@@ -168,4 +168,4 @@ Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Joblib · 
 
 ## 👤 Author
 
-Menna Ahmed · [GitHub](https://github.com/MennaAhmed404)
+Menna Ahmed · [GitHub](https://github.com/MennaAhmed404/titanic_project.git)
