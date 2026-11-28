@@ -19,7 +19,6 @@
 3-outliers
  ['Age', 'SibSp', 'Parch', 'Fare','Survived', 'Pclass','Cabin_Known']
   Age, parch and sibsp not have error values , these values real not outliers
-  
   -->analyse fare outliers with [retain or log1_transformation or capping]
 
   
