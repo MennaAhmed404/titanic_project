@@ -1,0 +1,26 @@
+0-df.drop(columns=['PassengerId'],inplace=True)
+  
+
+1-missing values
+  Delete rows that contain missing values in Embarked
+  df.dropna(subset=['Embarked'],inplace=True)
+  
+  Impute missing `Age` values using the median. -->[in preprocessing]
+  age_median = df["Age"].median()
+  df["Age"] = df["Age"].fillna(age_median)
+
+  Create a Cabin availability indicator[Cabin_Known]
+  Create a deck feature and preserve missingness
+
+
+2-duplicate
+  not exist
+
+3-outliers
+ ['Age', 'SibSp', 'Parch', 'Fare','Survived', 'Pclass','Cabin_Known']
+  Age, parch and sibsp not have error values , these values real not outliers
+  
+  -->analyse fare outliers with [retain or log1_transformation or capping]
+
+  
+  
